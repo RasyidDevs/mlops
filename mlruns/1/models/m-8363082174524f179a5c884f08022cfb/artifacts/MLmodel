@@ -1,0 +1,20 @@
+artifact_path: file:D:/dibimbing/assignment/MLOPS_41/mlruns/1/models/m-8363082174524f179a5c884f08022cfb/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.12.0
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.13.9
+mlflow_version: 3.5.1
+model_id: m-8363082174524f179a5c884f08022cfb
+model_size_bytes: 168592
+model_uuid: m-8363082174524f179a5c884f08022cfb
+prompts: null
+run_id: e7a5891bfaa145ac876132133c44a223
+utc_time_created: '2025-11-07 03:03:02.444125'
