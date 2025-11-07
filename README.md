@@ -3,6 +3,7 @@
 This project implements an end-to-end machine learning pipeline for predicting House Price. It includes data processing, model training, MLflow tracking, and model serving via FastAPI.
 
 ## Project Structure
+```
 telco_churn_prediction/
 ├── src/
 │   ├── data/
@@ -31,4 +32,5 @@ telco_churn_prediction/
 │   └── config.yaml
 ├── requirements.txt
 └── README.md
+```
 
