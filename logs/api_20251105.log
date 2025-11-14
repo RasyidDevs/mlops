@@ -1,0 +1,4 @@
+2025-11-05 10:14:18,631 - api - INFO - Running on prediction Request
+2025-11-05 10:14:18,643 - api - INFO - ledngth column 68
+2025-11-05 10:14:18,647 - api - INFO - length column 68
+2025-11-05 10:14:18,658 - api - ERROR - failed to predict data 400: Invalid Columns

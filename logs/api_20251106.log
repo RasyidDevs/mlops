@@ -1,0 +1,34 @@
+2025-11-06 07:35:57,775 - api - INFO - Running on prediction Request
+2025-11-06 07:35:57,799 - api - INFO - ledngth column 68
+2025-11-06 07:35:57,803 - api - INFO - length column 68
+2025-11-06 07:35:57,806 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-06 07:40:45,828 - api - INFO - Running on prediction Request
+2025-11-06 07:40:45,835 - api - INFO - ledngth column 68
+2025-11-06 07:40:45,837 - api - INFO - length column 68
+2025-11-06 07:40:45,841 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-06 07:42:18,337 - api - INFO - Running on prediction Request
+2025-11-06 07:42:18,345 - api - INFO - ledngth column 68
+2025-11-06 07:42:18,361 - api - INFO - length column 68
+2025-11-06 07:42:18,425 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-06 07:44:18,376 - api - INFO - Running on prediction Request
+2025-11-06 07:44:18,380 - api - INFO - mantap column 68
+2025-11-06 07:44:18,441 - api - INFO - length column 68
+2025-11-06 07:44:18,444 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-06 15:59:13,957 - api - INFO - Running on prediction Request
+2025-11-06 15:59:14,006 - api - INFO - mantap column 68
+2025-11-06 15:59:14,017 - api - INFO - length column 68
+2025-11-06 15:59:14,054 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-06 16:00:47,597 - api - INFO - Running on prediction Request
+2025-11-06 16:00:47,601 - api - INFO - mantap column 68
+2025-11-06 16:00:47,602 - api - INFO - length column 68
+2025-11-06 16:00:47,603 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-06 16:05:37,566 - api - INFO - Running on prediction Request
+2025-11-06 16:05:37,572 - api - INFO - mantap column 68
+2025-11-06 16:05:37,573 - api - INFO - length column 68
+2025-11-06 16:05:37,577 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-06 16:10:05,736 - api - INFO - Running on prediction Request
+2025-11-06 16:10:05,743 - api - INFO - length column 70
+2025-11-06 16:10:05,826 - api - ERROR - failed to predict data DataPreprocessor.run_processing() takes 1 positional argument but 2 were given
+2025-11-06 16:11:07,527 - api - INFO - Running on prediction Request
+2025-11-06 16:11:07,531 - api - INFO - length column 70
+2025-11-06 16:11:07,535 - api - ERROR - failed to predict data DataPreprocessor.run_processing() takes 1 positional argument but 2 were given

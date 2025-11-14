@@ -1,0 +1,54 @@
+2025-11-04 21:05:21,514 - api - INFO - Running on prediction Request
+2025-11-04 21:05:21,515 - api - ERROR - failed to predict data DataLoader.__init__() missing 1 required positional argument: 'data'
+2025-11-04 21:05:31,704 - api - INFO - Running on prediction Request
+2025-11-04 21:05:31,704 - api - ERROR - failed to predict data DataLoader.__init__() missing 1 required positional argument: 'data'
+2025-11-04 21:05:32,828 - api - INFO - Running on prediction Request
+2025-11-04 21:05:32,829 - api - ERROR - failed to predict data DataLoader.__init__() missing 1 required positional argument: 'data'
+2025-11-04 21:08:59,456 - api - INFO - Running on prediction Request
+2025-11-04 21:08:59,457 - api - ERROR - failed to predict data DataLoader.__init__() missing 1 required positional argument: 'data'
+2025-11-04 21:10:48,373 - api - INFO - Running on prediction Request
+2025-11-04 21:10:48,374 - api - ERROR - failed to predict data DataLoader.__init__() missing 1 required positional argument: 'data'
+2025-11-04 21:12:45,554 - api - INFO - Running on prediction Request
+2025-11-04 21:12:45,554 - api - ERROR - failed to predict data DataLoader.__init__() missing 1 required positional argument: 'data'
+2025-11-04 21:13:44,747 - api - INFO - Running on prediction Request
+2025-11-04 21:13:44,747 - api - ERROR - failed to predict data DataLoader.__init__() missing 1 required positional argument: 'data'
+2025-11-04 21:14:36,398 - api - INFO - Running on prediction Request
+2025-11-04 21:14:36,399 - api - ERROR - failed to predict data DataLoader.__init__() missing 1 required positional argument: 'data'
+2025-11-04 21:16:06,120 - api - INFO - Running on prediction Request
+2025-11-04 21:16:06,195 - api - INFO - length column 68
+2025-11-04 21:16:06,205 - api - ERROR - failed to predict data 400: Invalid Columns for MSSubClass=60 MSZoning='RL' LotFrontage=70.0 LotArea=8500 Street='Pave' Alley=None LotShape='Reg' LandContour='Lvl' Utilities='AllPub' LotConfig='Inside' LandSlope='Gtl' Condition1='Norm' Condition2='Norm' BldgType='1Fam' HouseStyle='2Story' OverallQual=7 OverallCond=5 YearBuilt=2005 YearRemodAdd=2006 RoofStyle='Gable' RoofMatl='CompShg' Exterior1st='VinylSd' Exterior2nd='VinylSd' MasVnrArea=150.0 ExterQual='Gd' ExterCond='TA' Foundation='PConc' BsmtQual='Gd' BsmtCond='TA' BsmtExposure='No' BsmtFinType1='GLQ' BsmtFinSF1=700 BsmtFinSF2=0 BsmtUnfSF=200 TotalBsmtSF=900 Heating='GasA' HeatingQC='Ex' CentralAir='Y' Electrical='SBrkr' LowQualFinSF=0 GrLivArea=1800 BsmtFullBath=1 BsmtHalfBath=0 FullBath=2 HalfBath=1 BedroomAbvGr=3 KitchenAbvGr=1 KitchenQual='Gd' Functional='Typ' Fireplaces=1 GarageType='Attchd' GarageFinish='RFn' GarageCars=2 GarageQual='TA' GarageCond='TA' PavedDrive='Y' WoodDeckSF=120 OpenPorchSF=60 EnclosedPorch=0 ScreenPorch=50 PoolArea=0 PoolQC=None Fence='MnPrv' MiscFeature=None MiscVal=0 MoSold=6 YrSold=2009 SaleType='WD'
+2025-11-04 21:16:18,740 - api - INFO - Running on prediction Request
+2025-11-04 21:16:18,747 - api - INFO - length column 68
+2025-11-04 21:16:18,758 - api - ERROR - failed to predict data 400: Invalid Columns for MSSubClass=60 MSZoning='RL' LotFrontage=70.0 LotArea=8500 Street='Pave' Alley=None LotShape='Reg' LandContour='Lvl' Utilities='AllPub' LotConfig='Inside' LandSlope='Gtl' Condition1='Norm' Condition2='Norm' BldgType='1Fam' HouseStyle='2Story' OverallQual=7 OverallCond=5 YearBuilt=2005 YearRemodAdd=2006 RoofStyle='Gable' RoofMatl='CompShg' Exterior1st='VinylSd' Exterior2nd='VinylSd' MasVnrArea=150.0 ExterQual='Gd' ExterCond='TA' Foundation='PConc' BsmtQual='Gd' BsmtCond='TA' BsmtExposure='No' BsmtFinType1='GLQ' BsmtFinSF1=700 BsmtFinSF2=0 BsmtUnfSF=200 TotalBsmtSF=900 Heating='GasA' HeatingQC='Ex' CentralAir='Y' Electrical='SBrkr' LowQualFinSF=0 GrLivArea=1800 BsmtFullBath=1 BsmtHalfBath=0 FullBath=2 HalfBath=1 BedroomAbvGr=3 KitchenAbvGr=1 KitchenQual='Gd' Functional='Typ' Fireplaces=1 GarageType='Attchd' GarageFinish='RFn' GarageCars=2 GarageQual='TA' GarageCond='TA' PavedDrive='Y' WoodDeckSF=120 OpenPorchSF=60 EnclosedPorch=0 ScreenPorch=50 PoolArea=0 PoolQC=None Fence='MnPrv' MiscFeature=None MiscVal=0 MoSold=6 YrSold=2009 SaleType='WD'
+2025-11-04 21:22:52,786 - api - INFO - Running on prediction Request
+2025-11-04 21:22:52,792 - api - INFO - length column 68
+2025-11-04 21:22:52,796 - api - ERROR - failed to predict data 400: Invalid Columns for MSSubClass=60 MSZoning='RL' LotFrontage=70.0 LotArea=8500 Street='Pave' Alley=None LotShape='Reg' LandContour='Lvl' Utilities='AllPub' LotConfig='Inside' LandSlope='Gtl' Condition1='Norm' Condition2='Norm' BldgType='1Fam' HouseStyle='2Story' OverallQual=7 OverallCond=5 YearBuilt=2005 YearRemodAdd=2006 RoofStyle='Gable' RoofMatl='CompShg' Exterior1st='VinylSd' Exterior2nd='VinylSd' MasVnrArea=150.0 ExterQual='Gd' ExterCond='TA' Foundation='PConc' BsmtQual='Gd' BsmtCond='TA' BsmtExposure='No' BsmtFinType1='GLQ' BsmtFinSF1=700 BsmtFinSF2=0 BsmtUnfSF=200 TotalBsmtSF=900 Heating='GasA' HeatingQC='Ex' CentralAir='Y' Electrical='SBrkr' LowQualFinSF=0 GrLivArea=1800 BsmtFullBath=1 BsmtHalfBath=0 FullBath=2 HalfBath=1 BedroomAbvGr=3 KitchenAbvGr=1 KitchenQual='Gd' Functional='Typ' Fireplaces=1 GarageType='Attchd' GarageFinish='RFn' GarageCars=2 GarageQual='TA' GarageCond='TA' PavedDrive='Y' WoodDeckSF=120 OpenPorchSF=60 EnclosedPorch=0 ScreenPorch=50 PoolArea=0 PoolQC=None Fence='MnPrv' MiscFeature=None MiscVal=0 MoSold=6 YrSold=2009 SaleType='WD'
+2025-11-04 21:37:23,668 - api - INFO - Running on prediction Request
+2025-11-04 21:37:23,726 - api - ERROR - failed to predict data 'NoneType' object has no attribute 'columns'
+2025-11-04 21:38:41,408 - api - INFO - Running on prediction Request
+2025-11-04 21:38:41,415 - api - ERROR - failed to predict data 'NoneType' object has no attribute 'columns'
+2025-11-04 21:41:40,948 - api - INFO - Running on prediction Request
+2025-11-04 21:41:40,951 - api - INFO - length column 68
+2025-11-04 21:41:40,956 - api - ERROR - failed to predict data 'NoneType' object has no attribute 'columns'
+2025-11-04 21:42:50,265 - api - INFO - Running on prediction Request
+2025-11-04 21:42:50,271 - api - INFO - ledngth column 68
+2025-11-04 21:42:50,277 - api - ERROR - failed to predict data 'NoneType' object has no attribute 'columns'
+2025-11-04 21:49:27,393 - api - INFO - Running on prediction Request
+2025-11-04 21:49:27,398 - api - INFO - ledngth column 68
+2025-11-04 21:49:27,401 - api - ERROR - failed to predict data 'NoneType' object has no attribute 'columns'
+2025-11-04 21:56:35,409 - api - INFO - Running on prediction Request
+2025-11-04 21:56:35,414 - api - INFO - ledngth column 68
+2025-11-04 21:56:35,417 - api - INFO - length column 68
+2025-11-04 21:56:35,418 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-04 21:58:22,728 - api - INFO - Running on prediction Request
+2025-11-04 21:58:22,735 - api - INFO - ledngth column 68
+2025-11-04 21:58:22,737 - api - INFO - length column 68
+2025-11-04 21:58:22,740 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-04 21:58:41,489 - api - INFO - Running on prediction Request
+2025-11-04 21:58:41,491 - api - INFO - ledngth column 68
+2025-11-04 21:58:41,491 - api - INFO - length column 68
+2025-11-04 21:58:41,492 - api - ERROR - failed to predict data 400: Invalid Columns
+2025-11-04 22:00:19,915 - api - INFO - Running on prediction Request
+2025-11-04 22:00:19,920 - api - INFO - ledngth column 68
+2025-11-04 22:00:19,921 - api - INFO - length column 68
+2025-11-04 22:00:19,924 - api - ERROR - failed to predict data 400: Invalid Columns

@@ -1,0 +1,22 @@
+2025-11-07 06:14:49,942 - data loader - INFO - Initialized Dataloader
+2025-11-07 06:14:49,950 - data loader - INFO - Validating data
+2025-11-07 06:17:44,950 - data loader - INFO - Initialized Dataloader
+2025-11-07 06:17:44,956 - data loader - INFO - Validating data
+2025-11-07 09:57:12,610 - data loader - INFO - Initialized Dataloader
+2025-11-07 09:57:12,610 - data loader - INFO - Validating data
+2025-11-07 09:57:12,610 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-07 09:57:12,612 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-07 10:03:00,307 - data loader - INFO - Initialized Dataloader
+2025-11-07 10:03:00,307 - data loader - INFO - Validating data
+2025-11-07 10:03:00,307 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-07 10:03:00,308 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-07 03:10:41,778 - data loader - INFO - Initialized Dataloader
+2025-11-07 03:10:41,781 - data loader - INFO - Validating data
+2025-11-07 03:38:34,694 - data loader - INFO - Initialized Dataloader
+2025-11-07 03:38:34,696 - data loader - INFO - Validating data
+2025-11-07 03:40:00,942 - data loader - INFO - Initialized Dataloader
+2025-11-07 03:40:00,944 - data loader - INFO - Validating data
+2025-11-07 03:42:06,889 - data loader - INFO - Initialized Dataloader
+2025-11-07 03:42:06,890 - data loader - INFO - Validating data
+2025-11-07 03:43:39,065 - data loader - INFO - Initialized Dataloader
+2025-11-07 03:43:39,066 - data loader - INFO - Validating data

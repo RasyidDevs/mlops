@@ -1,0 +1,25 @@
+2025-11-06 07:35:57,802 - data loader - INFO - Initialized Dataloader
+2025-11-06 07:35:57,804 - data loader - INFO - Validating data
+2025-11-06 07:35:57,806 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-06 07:40:45,836 - data loader - INFO - Initialized Dataloader
+2025-11-06 07:40:45,839 - data loader - INFO - Validating data
+2025-11-06 07:40:45,840 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-06 07:42:18,351 - data loader - INFO - Initialized Dataloader
+2025-11-06 07:42:18,422 - data loader - INFO - Validating data
+2025-11-06 07:42:18,423 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-06 07:44:18,382 - data loader - INFO - Initialized Dataloader
+2025-11-06 07:44:18,442 - data loader - INFO - Validating data
+2025-11-06 07:44:18,444 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-06 15:59:14,007 - data loader - INFO - Initialized Dataloader
+2025-11-06 15:59:14,037 - data loader - INFO - Validating data
+2025-11-06 15:59:14,053 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-06 16:00:47,601 - data loader - INFO - Initialized Dataloader
+2025-11-06 16:00:47,602 - data loader - INFO - Validating data
+2025-11-06 16:00:47,602 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-06 16:05:37,573 - data loader - INFO - Initialized Dataloader
+2025-11-06 16:05:37,576 - data loader - INFO - Validating data
+2025-11-06 16:05:37,577 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-06 16:10:05,741 - data loader - INFO - Initialized Dataloader
+2025-11-06 16:10:05,744 - data loader - INFO - Validating data
+2025-11-06 16:11:07,531 - data loader - INFO - Initialized Dataloader
+2025-11-06 16:11:07,532 - data loader - INFO - Validating data

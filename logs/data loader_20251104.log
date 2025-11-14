@@ -1,0 +1,93 @@
+2025-11-04 17:51:05,552 - data loader - INFO - Initialized Dataloader with path D:\dibimbing\assignment\MLOPS_41\artifacts\test.csv
+2025-11-04 17:51:05,583 - data loader - INFO - Data loaded successfully from D:\dibimbing\assignment\MLOPS_41\artifacts\test.csv
+2025-11-04 17:51:05,583 - data loader - INFO - Validating data
+2025-11-04 17:51:05,583 - data loader - ERROR - Missing columns: ['MSZoning', 'Street', 'Alley', 'LotShape', 'LandContour', 'Utilities', 'LotConfig', 'LandSlope', 'Condition1', 'Condition2', 'BldgType', 'HouseStyle', 'RoofStyle', 'RoofMatl', 'Exterior1st', 'Exterior2nd', 'ExterQual', 'ExterCond', 'Foundation', 'BsmtQual', 'BsmtCond', 'BsmtExposure', 'BsmtFinType1', 'Heating', 'HeatingQC', 'CentralAir', 'Electrical', 'KitchenQual', 'Functional', 'GarageType', 'GarageFinish', 'GarageQual', 'GarageCond', 'PavedDrive', 'PoolQC', 'Fence', 'MiscFeature', 'SaleType']
+2025-11-04 18:06:31,195 - data loader - INFO - Initialized Dataloader with path D:\dibimbing\assignment\MLOPS_41\artifacts\test.csv
+2025-11-04 18:06:31,201 - data loader - INFO - Data loaded successfully from D:\dibimbing\assignment\MLOPS_41\artifacts\test.csv
+2025-11-04 18:06:31,201 - data loader - INFO - Validating data
+2025-11-04 18:06:31,202 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:06:31,202 - data loader - INFO - Data split successfully Feature Shape: (292, 70), Target Shape: (292,)
+2025-11-04 18:09:20,139 - data loader - INFO - Initialized Dataloader with path D:\dibimbing\assignment\MLOPS_41\artifacts\test.csv
+2025-11-04 18:09:20,145 - data loader - INFO - Data loaded successfully from D:\dibimbing\assignment\MLOPS_41\artifacts\test.csv
+2025-11-04 18:09:20,145 - data loader - INFO - Validating data
+2025-11-04 18:09:20,145 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:09:20,146 - data loader - INFO - Data split successfully Feature Shape: (292, 70), Target Shape: (292,)
+2025-11-04 18:10:24,619 - data loader - INFO - Initialized Dataloader with path D:\dibimbing\assignment\MLOPS_41\artifacts\test.csv
+2025-11-04 18:10:24,626 - data loader - INFO - Data loaded successfully from D:\dibimbing\assignment\MLOPS_41\artifacts\test.csv
+2025-11-04 18:10:24,626 - data loader - INFO - Validating data
+2025-11-04 18:10:24,626 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:10:24,627 - data loader - INFO - Data split successfully Feature Shape: (292, 70), Target Shape: (292,)
+2025-11-04 18:21:10,940 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:21:10,940 - data loader - INFO - Validating data
+2025-11-04 18:21:10,941 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:21:10,941 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 18:22:18,588 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:22:18,588 - data loader - INFO - Validating data
+2025-11-04 18:22:18,589 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:22:18,589 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 18:25:43,659 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:25:43,659 - data loader - INFO - Validating data
+2025-11-04 18:25:43,660 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:25:43,660 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 18:33:32,752 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:33:32,752 - data loader - INFO - Validating data
+2025-11-04 18:33:32,753 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:33:32,754 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 18:36:20,613 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:36:20,614 - data loader - INFO - Validating data
+2025-11-04 18:36:20,614 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:36:20,615 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 18:38:51,729 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:38:51,729 - data loader - INFO - Validating data
+2025-11-04 18:38:51,729 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:38:51,730 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 18:45:23,166 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:45:23,166 - data loader - INFO - Validating data
+2025-11-04 18:45:23,167 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:45:23,168 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 18:49:59,490 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:49:59,491 - data loader - INFO - Validating data
+2025-11-04 18:49:59,491 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:49:59,492 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 18:51:59,285 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:51:59,286 - data loader - INFO - Validating data
+2025-11-04 18:51:59,286 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:51:59,286 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 18:59:58,859 - data loader - INFO - Initialized Dataloader
+2025-11-04 18:59:58,859 - data loader - INFO - Validating data
+2025-11-04 18:59:58,859 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 18:59:58,860 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 19:03:19,811 - data loader - INFO - Initialized Dataloader
+2025-11-04 19:03:19,811 - data loader - INFO - Validating data
+2025-11-04 19:03:19,811 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 19:03:19,812 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 19:08:15,299 - data loader - INFO - Initialized Dataloader
+2025-11-04 19:08:15,300 - data loader - INFO - Validating data
+2025-11-04 19:08:15,300 - data loader - INFO - Splitting data into features and target 'SalePrice'
+2025-11-04 19:08:15,301 - data loader - INFO - Data split successfully Feature Shape: (292, 80), Target Shape: (292,)
+2025-11-04 21:16:06,196 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:16:06,198 - data loader - INFO - Validating data
+2025-11-04 21:16:06,204 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch', 'SalePrice']
+2025-11-04 21:16:18,749 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:16:18,750 - data loader - INFO - Validating data
+2025-11-04 21:16:18,753 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch', 'SalePrice']
+2025-11-04 21:22:52,793 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:22:52,794 - data loader - INFO - Validating data
+2025-11-04 21:22:52,796 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-04 21:37:23,726 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:38:41,414 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:41:40,955 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:42:50,276 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:49:27,400 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:56:35,415 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:56:35,417 - data loader - INFO - Validating data
+2025-11-04 21:56:35,418 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-04 21:58:22,736 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:58:22,737 - data loader - INFO - Validating data
+2025-11-04 21:58:22,739 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-04 21:58:41,491 - data loader - INFO - Initialized Dataloader
+2025-11-04 21:58:41,492 - data loader - INFO - Validating data
+2025-11-04 21:58:41,492 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']
+2025-11-04 22:00:19,921 - data loader - INFO - Initialized Dataloader
+2025-11-04 22:00:19,922 - data loader - INFO - Validating data
+2025-11-04 22:00:19,923 - data loader - ERROR - Missing columns: ['2ndFlrSF', '3SsnPorch']

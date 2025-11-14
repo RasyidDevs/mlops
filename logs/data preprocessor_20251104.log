@@ -1,0 +1,1025 @@
+2025-11-04 18:09:20,186 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:09:20,186 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:09:20,187 - data preprocessor - INFO - Dropped columns: []
+2025-11-04 18:09:20,187 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:09:20,188 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:09:20,188 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:09:20,189 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:09:20,189 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:09:20,189 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:09:20,190 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:09:20,190 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:09:20,190 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:09:20,191 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:09:20,191 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:09:20,191 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:09:20,191 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:09:20,192 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:09:20,192 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:09:20,193 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:09:20,194 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:09:20,194 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:09:20,194 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:09:20,195 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:09:20,195 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:09:20,195 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:09:20,196 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:09:20,196 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:09:20,196 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:09:20,197 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:09:20,197 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:09:20,197 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:09:20,198 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:09:20,198 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:09:20,199 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:09:20,199 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:09:20,199 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:09:20,199 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:09:20,200 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:09:20,200 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:09:20,200 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:09:20,200 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:09:20,201 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:09:20,202 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:09:20,204 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:09:20,204 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:09:20,205 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:09:20,205 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:09:20,206 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:09:20,206 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:09:20,207 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:09:20,208 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:09:20,209 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:09:20,210 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:09:20,211 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:09:20,211 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:09:20,212 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:09:20,212 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:09:20,213 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:09:20,214 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:09:20,215 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:09:20,215 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:09:20,216 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:09:20,217 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:09:20,218 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:09:20,219 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:09:20,219 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:09:20,220 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:09:20,221 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:09:20,222 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:09:20,223 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:09:20,223 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:09:20,224 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:09:20,224 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:09:20,225 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:09:20,226 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:09:20,226 - data preprocessor - ERROR - Error encoding categorical variables: 'categorical_columns'
+2025-11-04 18:10:24,628 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:10:24,628 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:10:24,628 - data preprocessor - INFO - Dropped columns: []
+2025-11-04 18:10:24,629 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:10:24,629 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:10:24,630 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:10:24,630 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:10:24,630 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:10:24,630 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:10:24,631 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:10:24,631 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:10:24,631 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:10:24,632 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:10:24,632 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:10:24,633 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:10:24,633 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:10:24,634 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:10:24,634 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:10:24,634 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:10:24,634 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:10:24,635 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:10:24,635 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:10:24,635 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:10:24,636 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:10:24,637 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:10:24,638 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:10:24,638 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:10:24,638 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:10:24,639 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:10:24,639 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:10:24,639 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:10:24,640 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:10:24,641 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:10:24,641 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:10:24,642 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:10:24,642 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:10:24,642 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:10:24,642 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:10:24,643 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:10:24,644 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:10:24,644 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:10:24,644 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:10:24,645 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:10:24,645 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:10:24,646 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:10:24,646 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:10:24,646 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:10:24,646 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:10:24,646 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:10:24,647 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:10:24,647 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:10:24,647 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:10:24,648 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:10:24,649 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:10:24,649 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:10:24,649 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:10:24,650 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:10:24,650 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:10:24,651 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:10:24,652 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:10:24,652 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:10:24,653 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:10:24,653 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:10:24,653 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:10:24,654 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:10:24,654 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:10:24,654 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:10:24,654 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:10:24,655 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:10:24,655 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:10:24,655 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:10:24,655 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:10:24,655 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:10:24,656 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:10:24,656 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:10:25,693 - data preprocessor - INFO - Encoding selesai
+2025-11-04 18:10:25,693 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 18:10:25,693 - data preprocessor - ERROR - Error scaling numerical columns
+2025-11-04 18:22:18,590 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:22:18,628 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:22:18,629 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 18:22:18,630 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:22:18,631 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:22:18,631 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:22:18,631 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:22:18,632 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:22:18,632 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:22:18,632 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:22:18,632 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:22:18,633 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:22:18,633 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:22:18,633 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:22:18,633 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:22:18,634 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:22:18,634 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:22:18,634 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:22:18,635 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:22:18,635 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:22:18,635 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:22:18,635 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:22:18,637 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:22:18,637 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:22:18,638 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:22:18,638 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:22:18,639 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:22:18,639 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:22:18,639 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:22:18,640 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:22:18,640 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:22:18,640 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:22:18,640 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:22:18,641 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:22:18,641 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:22:18,641 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:22:18,642 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:22:18,642 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:22:18,643 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:22:18,644 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:22:18,645 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:22:18,645 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:22:18,646 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:22:18,646 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:22:18,646 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:22:18,647 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:22:18,647 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:22:18,648 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:22:18,648 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:22:18,649 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:22:18,649 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:22:18,650 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:22:18,650 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:22:18,650 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:22:18,650 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:22:18,651 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:22:18,651 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:22:18,651 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:22:18,651 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:22:18,652 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:22:18,652 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:22:18,652 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:22:18,652 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:22:18,653 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:22:18,653 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:22:18,654 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:22:18,654 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:22:18,655 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:22:18,655 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:22:18,656 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:22:18,656 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:22:18,657 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:22:18,657 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:22:18,657 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:22:18,657 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:22:18,657 - data preprocessor - ERROR - Error encoding categorical variables: [Errno 2] No such file or directory: 'D:\\dibimbing\\assignment\\MLOPS_41\\artifacts\\models\\preprocessing\\ohe.pkl'
+2025-11-04 18:25:43,661 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:25:43,661 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:25:43,661 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 18:25:43,662 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:25:43,662 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:25:43,663 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:25:43,663 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:25:43,664 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:25:43,664 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:25:43,666 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:25:43,666 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:25:43,667 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:25:43,667 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:25:43,668 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:25:43,668 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:25:43,668 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:25:43,668 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:25:43,669 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:25:43,669 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:25:43,669 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:25:43,669 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:25:43,670 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:25:43,670 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:25:43,671 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:25:43,671 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:25:43,672 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:25:43,672 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:25:43,673 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:25:43,673 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:25:43,674 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:25:43,675 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:25:43,675 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:25:43,676 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:25:43,676 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:25:43,677 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:25:43,677 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:25:43,677 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:25:43,677 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:25:43,678 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:25:43,678 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:25:43,678 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:25:43,679 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:25:43,679 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:25:43,679 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:25:43,679 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:25:43,679 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:25:43,680 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:25:43,680 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:25:43,680 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:25:43,680 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:25:43,681 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:25:43,681 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:25:43,681 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:25:43,682 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:25:43,682 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:25:43,682 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:25:43,682 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:25:43,683 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:25:43,683 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:25:43,684 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:25:43,685 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:25:43,685 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:25:43,686 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:25:43,686 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:25:43,686 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:25:43,687 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:25:43,687 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:25:43,687 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:25:43,687 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:25:43,688 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:25:43,688 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:25:43,688 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:25:43,688 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:25:43,688 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:25:43,688 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:25:43,698 - data preprocessor - INFO - Encoding selesai
+2025-11-04 18:25:43,698 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 18:25:43,701 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 18:33:34,036 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:33:34,037 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:33:34,038 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 18:33:34,038 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:33:34,039 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:33:34,040 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:33:34,040 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:33:34,040 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:33:34,041 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:33:34,041 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:33:34,041 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:33:34,042 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:33:34,042 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:33:34,042 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:33:34,043 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:33:34,043 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:33:34,043 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:33:34,044 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:33:34,044 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:33:34,044 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:33:34,045 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:33:34,045 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:33:34,045 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:33:34,046 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:33:34,046 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:33:34,046 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:33:34,047 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:33:34,047 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:33:34,048 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:33:34,048 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:33:34,048 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:33:34,049 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:33:34,049 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:33:34,050 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:33:34,050 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:33:34,050 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:33:34,050 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:33:34,051 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:33:34,051 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:33:34,052 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:33:34,052 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:33:34,052 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:33:34,053 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:33:34,053 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:33:34,053 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:33:34,054 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:33:34,054 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:33:34,054 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:33:34,054 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:33:34,055 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:33:34,055 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:33:34,055 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:33:34,056 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:33:34,056 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:33:34,056 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:33:34,057 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:33:34,058 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:33:34,058 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:33:34,059 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:33:34,059 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:33:34,059 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:33:34,059 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:33:34,060 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:33:34,060 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:33:34,060 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:33:34,061 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:33:34,061 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:33:34,061 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:33:34,062 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:33:34,062 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:33:34,062 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:33:34,063 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:33:34,063 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:33:34,063 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:33:34,063 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:33:34,073 - data preprocessor - INFO - Encoding selesai
+2025-11-04 18:33:34,073 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 18:33:34,076 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 18:36:20,786 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:36:20,786 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:36:20,789 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 18:36:20,789 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:36:20,790 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:36:20,790 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:36:20,791 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:36:20,791 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:36:20,791 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:36:20,791 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:36:20,792 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:36:20,792 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:36:20,792 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:36:20,792 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:36:20,793 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:36:20,793 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:36:20,793 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:36:20,793 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:36:20,793 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:36:20,793 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:36:20,794 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:36:20,794 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:36:20,794 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:36:20,794 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:36:20,794 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:36:20,795 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:36:20,795 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:36:20,795 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:36:20,795 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:36:20,796 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:36:20,796 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:36:20,797 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:36:20,797 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:36:20,798 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:36:20,799 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:36:20,799 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:36:20,799 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:36:20,799 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:36:20,800 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:36:20,800 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:36:20,800 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:36:20,800 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:36:20,801 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:36:20,801 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:36:20,801 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:36:20,801 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:36:20,801 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:36:20,802 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:36:20,802 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:36:20,803 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:36:20,803 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:36:20,803 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:36:20,804 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:36:20,804 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:36:20,804 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:36:20,804 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:36:20,804 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:36:20,811 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:36:20,811 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:36:20,812 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:36:20,812 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:36:20,812 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:36:20,813 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:36:20,813 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:36:20,813 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:36:20,814 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:36:20,814 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:36:20,814 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:36:20,815 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:36:20,815 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:36:20,816 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:36:20,816 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:36:20,816 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:36:20,817 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:36:20,817 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:36:20,831 - data preprocessor - INFO - Encoding selesai
+2025-11-04 18:36:20,831 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 18:36:20,835 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 18:38:51,947 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:38:51,947 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:38:51,948 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 18:38:51,948 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:38:51,949 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:38:51,950 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:38:51,950 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:38:51,950 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:38:51,950 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:38:51,951 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:38:51,951 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:38:51,951 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:38:51,951 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:38:51,951 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:38:51,951 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:38:51,951 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:38:51,952 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:38:51,952 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:38:51,952 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:38:51,952 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:38:51,952 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:38:51,952 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:38:51,952 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:38:51,953 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:38:51,953 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:38:51,953 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:38:51,953 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:38:51,954 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:38:51,954 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:38:51,955 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:38:51,955 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:38:51,956 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:38:51,956 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:38:51,956 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:38:51,957 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:38:51,958 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:38:51,958 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:38:51,958 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:38:51,959 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:38:51,959 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:38:51,959 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:38:51,960 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:38:51,960 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:38:51,961 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:38:51,962 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:38:51,963 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:38:51,963 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:38:51,964 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:38:51,964 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:38:51,964 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:38:51,965 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:38:51,965 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:38:51,966 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:38:51,966 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:38:51,966 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:38:51,967 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:38:51,967 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:38:51,968 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:38:51,968 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:38:51,969 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:38:51,969 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:38:51,969 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:38:51,970 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:38:51,970 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:38:51,971 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:38:51,971 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:38:51,971 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:38:51,973 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:38:51,974 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:38:51,974 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:38:51,974 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:38:51,975 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:38:51,975 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:38:51,975 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:38:51,976 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:38:51,988 - data preprocessor - INFO - Encoding selesai
+2025-11-04 18:38:51,989 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 18:38:51,991 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 18:45:23,350 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:45:23,350 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:45:23,351 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 18:45:23,352 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:45:23,353 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:45:23,353 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:45:23,354 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:45:23,354 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:45:23,355 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:45:23,355 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:45:23,356 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:45:23,356 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:45:23,357 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:45:23,357 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:45:23,358 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:45:23,358 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:45:23,359 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:45:23,359 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:45:23,360 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:45:23,361 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:45:23,361 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:45:23,362 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:45:23,362 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:45:23,363 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:45:23,363 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:45:23,364 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:45:23,364 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:45:23,365 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:45:23,365 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:45:23,366 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:45:23,366 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:45:23,367 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:45:23,368 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:45:23,368 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:45:23,369 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:45:23,369 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:45:23,370 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:45:23,371 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:45:23,371 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:45:23,372 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:45:23,373 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:45:23,373 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:45:23,374 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:45:23,375 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:45:23,375 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:45:23,376 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:45:23,376 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:45:23,377 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:45:23,377 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:45:23,378 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:45:23,379 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:45:23,446 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:45:23,487 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:45:23,529 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:45:23,570 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:45:23,578 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:45:23,584 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:45:23,588 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:45:23,615 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:45:23,673 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:45:23,690 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:45:23,692 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:45:23,701 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:45:23,706 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:45:23,715 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:45:23,718 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:45:23,721 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:45:23,725 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:45:23,731 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:45:23,735 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:45:23,737 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:45:23,742 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:45:23,744 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:45:23,748 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:45:23,749 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:45:23,832 - data preprocessor - INFO - Encoding selesai
+2025-11-04 18:45:23,833 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 18:45:23,871 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 18:49:59,654 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:49:59,654 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:49:59,655 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 18:49:59,655 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:49:59,656 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:49:59,657 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:49:59,657 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:49:59,657 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:49:59,658 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:49:59,658 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:49:59,659 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:49:59,659 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:49:59,660 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:49:59,660 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:49:59,661 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:49:59,661 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:49:59,662 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:49:59,663 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:49:59,663 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:49:59,664 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:49:59,664 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:49:59,665 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:49:59,665 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:49:59,665 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:49:59,666 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:49:59,666 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:49:59,666 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:49:59,667 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:49:59,667 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:49:59,668 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:49:59,668 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:49:59,669 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:49:59,669 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:49:59,670 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:49:59,670 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:49:59,671 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:49:59,671 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:49:59,671 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:49:59,671 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:49:59,672 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:49:59,672 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:49:59,672 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:49:59,673 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:49:59,674 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:49:59,675 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:49:59,675 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:49:59,675 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:49:59,676 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:49:59,676 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:49:59,677 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:49:59,677 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:49:59,677 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:49:59,678 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:49:59,678 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:49:59,678 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:49:59,679 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:49:59,680 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:49:59,681 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:49:59,682 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:49:59,682 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:49:59,683 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:49:59,683 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:49:59,683 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:49:59,684 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:49:59,684 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:49:59,685 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:49:59,685 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:49:59,685 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:49:59,686 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:49:59,687 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:49:59,687 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:49:59,687 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:49:59,688 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:49:59,688 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:49:59,688 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:49:59,697 - data preprocessor - INFO - Encoding selesai
+2025-11-04 18:49:59,697 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 18:49:59,701 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 18:51:59,458 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:51:59,458 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:51:59,459 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 18:51:59,459 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:51:59,460 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:51:59,460 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:51:59,460 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:51:59,460 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:51:59,461 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:51:59,461 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:51:59,461 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:51:59,461 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:51:59,461 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:51:59,462 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:51:59,462 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:51:59,462 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:51:59,462 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:51:59,462 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:51:59,463 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:51:59,463 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:51:59,463 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:51:59,463 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:51:59,463 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:51:59,464 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:51:59,464 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:51:59,464 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:51:59,464 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:51:59,464 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:51:59,465 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:51:59,465 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:51:59,465 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:51:59,465 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:51:59,465 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:51:59,466 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:51:59,466 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:51:59,466 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:51:59,467 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:51:59,467 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:51:59,467 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:51:59,468 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:51:59,468 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:51:59,468 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:51:59,468 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:51:59,469 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:51:59,469 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:51:59,469 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:51:59,469 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:51:59,470 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:51:59,471 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:51:59,471 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:51:59,471 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:51:59,471 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:51:59,472 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:51:59,472 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:51:59,472 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:51:59,473 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:51:59,473 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:51:59,473 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:51:59,474 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:51:59,474 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:51:59,475 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:51:59,475 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:51:59,475 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:51:59,476 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:51:59,476 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:51:59,476 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:51:59,476 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:51:59,477 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:51:59,477 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:51:59,477 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:51:59,478 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:51:59,478 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:51:59,478 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:51:59,478 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:51:59,479 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:51:59,491 - data preprocessor - INFO - Encoding selesai
+2025-11-04 18:51:59,491 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 18:51:59,496 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 18:59:59,214 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 18:59:59,214 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 18:59:59,215 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 18:59:59,216 - data preprocessor - INFO - Imputing missing values
+2025-11-04 18:59:59,217 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 18:59:59,217 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 18:59:59,217 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 18:59:59,218 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 18:59:59,218 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 18:59:59,219 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 18:59:59,219 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 18:59:59,220 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 18:59:59,221 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 18:59:59,221 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 18:59:59,222 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 18:59:59,222 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 18:59:59,223 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 18:59:59,223 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 18:59:59,224 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 18:59:59,225 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 18:59:59,226 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 18:59:59,226 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 18:59:59,227 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 18:59:59,228 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 18:59:59,228 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 18:59:59,229 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 18:59:59,229 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 18:59:59,230 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 18:59:59,230 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 18:59:59,230 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 18:59:59,231 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 18:59:59,231 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 18:59:59,231 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 18:59:59,231 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 18:59:59,232 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 18:59:59,232 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 18:59:59,232 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 18:59:59,233 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 18:59:59,234 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 18:59:59,234 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 18:59:59,235 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 18:59:59,235 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 18:59:59,236 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 18:59:59,236 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 18:59:59,236 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 18:59:59,237 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 18:59:59,237 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 18:59:59,237 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 18:59:59,238 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 18:59:59,238 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 18:59:59,238 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 18:59:59,238 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 18:59:59,239 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 18:59:59,240 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 18:59:59,240 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 18:59:59,241 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 18:59:59,241 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 18:59:59,242 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 18:59:59,242 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 18:59:59,243 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 18:59:59,243 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 18:59:59,243 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 18:59:59,244 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 18:59:59,244 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 18:59:59,244 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 18:59:59,245 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 18:59:59,245 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 18:59:59,246 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 18:59:59,246 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 18:59:59,246 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 18:59:59,247 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 18:59:59,247 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 18:59:59,247 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 18:59:59,247 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 18:59:59,248 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 18:59:59,258 - data preprocessor - INFO - Encoding selesai
+2025-11-04 18:59:59,258 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 18:59:59,261 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 19:03:20,007 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 19:03:20,008 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 19:03:20,008 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 19:03:20,009 - data preprocessor - INFO - Imputing missing values
+2025-11-04 19:03:20,009 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 19:03:20,010 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 19:03:20,010 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 19:03:20,010 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 19:03:20,011 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 19:03:20,011 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 19:03:20,011 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 19:03:20,011 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 19:03:20,012 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 19:03:20,012 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 19:03:20,012 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 19:03:20,013 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 19:03:20,013 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 19:03:20,014 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 19:03:20,015 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 19:03:20,016 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 19:03:20,016 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 19:03:20,017 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 19:03:20,017 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 19:03:20,018 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 19:03:20,018 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 19:03:20,019 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 19:03:20,019 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 19:03:20,020 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 19:03:20,020 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 19:03:20,020 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 19:03:20,020 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 19:03:20,021 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 19:03:20,021 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 19:03:20,022 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 19:03:20,023 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 19:03:20,023 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 19:03:20,024 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 19:03:20,024 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 19:03:20,025 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 19:03:20,025 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 19:03:20,026 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 19:03:20,026 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 19:03:20,027 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 19:03:20,028 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 19:03:20,029 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 19:03:20,029 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 19:03:20,030 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 19:03:20,030 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 19:03:20,030 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 19:03:20,031 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 19:03:20,031 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 19:03:20,031 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 19:03:20,031 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 19:03:20,031 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 19:03:20,032 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 19:03:20,032 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 19:03:20,032 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 19:03:20,032 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 19:03:20,033 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 19:03:20,033 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 19:03:20,034 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 19:03:20,035 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 19:03:20,035 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 19:03:20,036 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 19:03:20,036 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 19:03:20,037 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 19:03:20,037 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 19:03:20,037 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 19:03:20,038 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 19:03:20,038 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 19:03:20,038 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 19:03:20,038 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 19:03:20,039 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 19:03:20,040 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 19:03:20,040 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 19:03:20,050 - data preprocessor - INFO - Encoding selesai
+2025-11-04 19:03:20,050 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 19:03:20,054 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 19:08:15,610 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 19:08:15,610 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 19:08:15,611 - data preprocessor - INFO - Dropped columns: ['Id', 'Neighborhood', 'MasVnrType', 'BsmtFinType2', '1stFlrSF', 'TotRmsAbvGrd', 'FireplaceQu', 'GarageYrBlt', 'GarageArea', 'SaleCondition']
+2025-11-04 19:08:15,612 - data preprocessor - INFO - Imputing missing values
+2025-11-04 19:08:15,613 - data preprocessor - INFO - Imputed missing values in categorical column 'MSSubClass' with mode: 50.0
+2025-11-04 19:08:15,613 - data preprocessor - INFO - Imputed missing values in categorical column 'MSZoning' with mode: RL
+2025-11-04 19:08:15,614 - data preprocessor - INFO - Imputed missing values in categorical column 'LotFrontage' with mode: 70.0
+2025-11-04 19:08:15,614 - data preprocessor - INFO - Imputed missing values in categorical column 'LotArea' with mode: 9600.0
+2025-11-04 19:08:15,615 - data preprocessor - INFO - Imputed missing values in categorical column 'Street' with mode: Pave
+2025-11-04 19:08:15,615 - data preprocessor - INFO - Imputed missing values in categorical column 'Alley' with mode: Grvl
+2025-11-04 19:08:15,616 - data preprocessor - INFO - Imputed missing values in categorical column 'LotShape' with mode: Reg
+2025-11-04 19:08:15,616 - data preprocessor - INFO - Imputed missing values in categorical column 'LandContour' with mode: Lvl
+2025-11-04 19:08:15,616 - data preprocessor - INFO - Imputed missing values in categorical column 'Utilities' with mode: AllPub
+2025-11-04 19:08:15,616 - data preprocessor - INFO - Imputed missing values in categorical column 'LotConfig' with mode: Inside
+2025-11-04 19:08:15,617 - data preprocessor - INFO - Imputed missing values in categorical column 'LandSlope' with mode: Gtl
+2025-11-04 19:08:15,617 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition1' with mode: Norm
+2025-11-04 19:08:15,617 - data preprocessor - INFO - Imputed missing values in categorical column 'Condition2' with mode: Norm
+2025-11-04 19:08:15,618 - data preprocessor - INFO - Imputed missing values in categorical column 'BldgType' with mode: 1Fam
+2025-11-04 19:08:15,618 - data preprocessor - INFO - Imputed missing values in categorical column 'HouseStyle' with mode: 1Story
+2025-11-04 19:08:15,618 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallQual' with mode: 6.0
+2025-11-04 19:08:15,618 - data preprocessor - INFO - Imputed missing values in categorical column 'OverallCond' with mode: 5.0
+2025-11-04 19:08:15,619 - data preprocessor - INFO - Imputed missing values in categorical column 'YearBuilt' with mode: 1972.0
+2025-11-04 19:08:15,619 - data preprocessor - INFO - Imputed missing values in categorical column 'YearRemodAdd' with mode: 1994.0
+2025-11-04 19:08:15,619 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofStyle' with mode: Gable
+2025-11-04 19:08:15,620 - data preprocessor - INFO - Imputed missing values in categorical column 'RoofMatl' with mode: CompShg
+2025-11-04 19:08:15,621 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior1st' with mode: VinylSd
+2025-11-04 19:08:15,621 - data preprocessor - INFO - Imputed missing values in categorical column 'Exterior2nd' with mode: VinylSd
+2025-11-04 19:08:15,622 - data preprocessor - INFO - Imputed missing values in categorical column 'MasVnrArea' with mode: 0.0
+2025-11-04 19:08:15,622 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterQual' with mode: TA
+2025-11-04 19:08:15,623 - data preprocessor - INFO - Imputed missing values in categorical column 'ExterCond' with mode: TA
+2025-11-04 19:08:15,623 - data preprocessor - INFO - Imputed missing values in categorical column 'Foundation' with mode: PConc
+2025-11-04 19:08:15,624 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtQual' with mode: TA
+2025-11-04 19:08:15,624 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtCond' with mode: TA
+2025-11-04 19:08:15,625 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtExposure' with mode: No
+2025-11-04 19:08:15,625 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinType1' with mode: Unf
+2025-11-04 19:08:15,626 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF1' with mode: 384.5
+2025-11-04 19:08:15,627 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFinSF2' with mode: 0.0
+2025-11-04 19:08:15,627 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtUnfSF' with mode: 480.0
+2025-11-04 19:08:15,628 - data preprocessor - INFO - Imputed missing values in categorical column 'TotalBsmtSF' with mode: 997.5
+2025-11-04 19:08:15,628 - data preprocessor - INFO - Imputed missing values in categorical column 'Heating' with mode: GasA
+2025-11-04 19:08:15,629 - data preprocessor - INFO - Imputed missing values in categorical column 'HeatingQC' with mode: Ex
+2025-11-04 19:08:15,629 - data preprocessor - INFO - Imputed missing values in categorical column 'CentralAir' with mode: Y
+2025-11-04 19:08:15,630 - data preprocessor - INFO - Imputed missing values in categorical column 'Electrical' with mode: SBrkr
+2025-11-04 19:08:15,630 - data preprocessor - INFO - Imputed missing values in categorical column '2ndFlrSF' with mode: 0.0
+2025-11-04 19:08:15,630 - data preprocessor - INFO - Imputed missing values in categorical column 'LowQualFinSF' with mode: 0.0
+2025-11-04 19:08:15,631 - data preprocessor - INFO - Imputed missing values in categorical column 'GrLivArea' with mode: 1473.0
+2025-11-04 19:08:15,631 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtFullBath' with mode: 0.0
+2025-11-04 19:08:15,632 - data preprocessor - INFO - Imputed missing values in categorical column 'BsmtHalfBath' with mode: 0.0
+2025-11-04 19:08:15,632 - data preprocessor - INFO - Imputed missing values in categorical column 'FullBath' with mode: 2.0
+2025-11-04 19:08:15,632 - data preprocessor - INFO - Imputed missing values in categorical column 'HalfBath' with mode: 0.0
+2025-11-04 19:08:15,632 - data preprocessor - INFO - Imputed missing values in categorical column 'BedroomAbvGr' with mode: 3.0
+2025-11-04 19:08:15,633 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenAbvGr' with mode: 1.0
+2025-11-04 19:08:15,633 - data preprocessor - INFO - Imputed missing values in categorical column 'KitchenQual' with mode: TA
+2025-11-04 19:08:15,634 - data preprocessor - INFO - Imputed missing values in categorical column 'Functional' with mode: Typ
+2025-11-04 19:08:15,634 - data preprocessor - INFO - Imputed missing values in categorical column 'Fireplaces' with mode: 1.0
+2025-11-04 19:08:15,635 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageType' with mode: Attchd
+2025-11-04 19:08:15,635 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageFinish' with mode: Unf
+2025-11-04 19:08:15,636 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCars' with mode: 2.0
+2025-11-04 19:08:15,636 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageQual' with mode: TA
+2025-11-04 19:08:15,637 - data preprocessor - INFO - Imputed missing values in categorical column 'GarageCond' with mode: TA
+2025-11-04 19:08:15,637 - data preprocessor - INFO - Imputed missing values in categorical column 'PavedDrive' with mode: Y
+2025-11-04 19:08:15,637 - data preprocessor - INFO - Imputed missing values in categorical column 'WoodDeckSF' with mode: 0.0
+2025-11-04 19:08:15,638 - data preprocessor - INFO - Imputed missing values in categorical column 'OpenPorchSF' with mode: 27.0
+2025-11-04 19:08:15,638 - data preprocessor - INFO - Imputed missing values in categorical column 'EnclosedPorch' with mode: 0.0
+2025-11-04 19:08:15,638 - data preprocessor - INFO - Imputed missing values in categorical column '3SsnPorch' with mode: 0.0
+2025-11-04 19:08:15,639 - data preprocessor - INFO - Imputed missing values in categorical column 'ScreenPorch' with mode: 0.0
+2025-11-04 19:08:15,639 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolArea' with mode: 0.0
+2025-11-04 19:08:15,640 - data preprocessor - INFO - Imputed missing values in categorical column 'PoolQC' with mode: Ex
+2025-11-04 19:08:15,641 - data preprocessor - INFO - Imputed missing values in categorical column 'Fence' with mode: MnPrv
+2025-11-04 19:08:15,641 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscFeature' with mode: Shed
+2025-11-04 19:08:15,642 - data preprocessor - INFO - Imputed missing values in categorical column 'MiscVal' with mode: 0.0
+2025-11-04 19:08:15,642 - data preprocessor - INFO - Imputed missing values in categorical column 'MoSold' with mode: 6.0
+2025-11-04 19:08:15,643 - data preprocessor - INFO - Imputed missing values in categorical column 'YrSold' with mode: 2008.0
+2025-11-04 19:08:15,643 - data preprocessor - INFO - Imputed missing values in categorical column 'SaleType' with mode: WD
+2025-11-04 19:08:15,643 - data preprocessor - INFO - Encoding categorical variables
+2025-11-04 19:08:15,695 - data preprocessor - INFO - Encoding selesai
+2025-11-04 19:08:15,695 - data preprocessor - INFO - Scalling numerical columns
+2025-11-04 19:08:15,699 - data preprocessor - INFO - Scalling numerical succeds!
+2025-11-04 21:37:23,724 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 21:37:23,725 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 21:37:23,726 - data preprocessor - INFO - Dropped columns: []
+2025-11-04 21:38:41,412 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 21:38:41,412 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 21:38:41,414 - data preprocessor - INFO - Dropped columns: []
+2025-11-04 21:41:40,953 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 21:41:40,953 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 21:41:40,955 - data preprocessor - INFO - Dropped columns: []
+2025-11-04 21:42:50,272 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 21:42:50,273 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 21:42:50,275 - data preprocessor - INFO - Dropped columns: []
+2025-11-04 21:49:27,398 - data preprocessor - INFO - DataPreprocessor initialized
+2025-11-04 21:49:27,399 - data preprocessor - INFO - Dropping unnecessary columns
+2025-11-04 21:49:27,400 - data preprocessor - INFO - Dropped columns: []

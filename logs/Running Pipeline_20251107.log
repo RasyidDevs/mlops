@@ -1,0 +1,12 @@
+2025-11-07 09:57:12,562 - Running Pipeline - INFO - Deleted existing MLflow database
+2025-11-07 09:57:12,562 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-07 09:57:12,562 - Running Pipeline - INFO - Step 1: loading data
+2025-11-07 09:57:12,866 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-07 09:57:13,022 - Running Pipeline - INFO - Step 3: Predict and Evaluation
+2025-11-07 09:57:16,837 - Running Pipeline - INFO - MLflow setup completed successfully
+2025-11-07 10:03:00,236 - Running Pipeline - INFO - Deleted existing MLflow database
+2025-11-07 10:03:00,236 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-07 10:03:00,236 - Running Pipeline - INFO - Step 1: loading data
+2025-11-07 10:03:00,552 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-07 10:03:00,639 - Running Pipeline - INFO - Step 3: Predict and Evaluation
+2025-11-07 10:03:02,200 - Running Pipeline - INFO - MLflow setup completed successfully

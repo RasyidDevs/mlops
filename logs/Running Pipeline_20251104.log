@@ -1,0 +1,49 @@
+2025-11-04 18:33:24,113 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-04 18:33:32,734 - Running Pipeline - INFO - MLflow setup completed successfully
+2025-11-04 18:33:32,736 - Running Pipeline - INFO - Step 1: loading data
+2025-11-04 18:33:34,036 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-04 18:33:35,180 - Running Pipeline - ERROR - Pipeline execution failed: Run with UUID 287eae0937c945f49d6740592c6ac992 is already active. To start a new run, first end the current run with mlflow.end_run(). To start a nested run, call start_run with nested=True
+2025-11-04 18:36:19,761 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-04 18:36:20,559 - Running Pipeline - INFO - MLflow setup completed successfully
+2025-11-04 18:36:20,597 - Running Pipeline - INFO - Step 1: loading data
+2025-11-04 18:36:20,785 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-04 18:36:21,229 - Running Pipeline - ERROR - Pipeline execution failed: 'params'
+2025-11-04 18:38:51,067 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-04 18:38:51,715 - Running Pipeline - INFO - MLflow setup completed successfully
+2025-11-04 18:38:51,715 - Running Pipeline - INFO - Step 1: loading data
+2025-11-04 18:38:51,946 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-04 18:45:21,751 - Running Pipeline - INFO - Deleted existing MLflow database
+2025-11-04 18:45:21,751 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-04 18:45:23,147 - Running Pipeline - INFO - MLflow setup completed successfully
+2025-11-04 18:45:23,148 - Running Pipeline - INFO - Step 1: loading data
+2025-11-04 18:45:23,349 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-04 18:49:58,102 - Running Pipeline - INFO - Deleted existing MLflow database
+2025-11-04 18:49:58,102 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-04 18:49:59,472 - Running Pipeline - INFO - MLflow setup completed successfully
+2025-11-04 18:49:59,474 - Running Pipeline - INFO - Step 1: loading data
+2025-11-04 18:49:59,653 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-04 18:49:59,701 - Running Pipeline - INFO - Step 3: Predict and Evaluation
+2025-11-04 18:51:57,996 - Running Pipeline - INFO - Deleted existing MLflow database
+2025-11-04 18:51:57,997 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-04 18:51:59,270 - Running Pipeline - INFO - MLflow setup completed successfully
+2025-11-04 18:51:59,270 - Running Pipeline - INFO - Step 1: loading data
+2025-11-04 18:51:59,457 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-04 18:51:59,497 - Running Pipeline - INFO - Step 3: Predict and Evaluation
+2025-11-04 18:59:58,847 - Running Pipeline - INFO - Deleted existing MLflow database
+2025-11-04 18:59:58,847 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-04 18:59:58,848 - Running Pipeline - INFO - Step 1: loading data
+2025-11-04 18:59:59,212 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-04 18:59:59,262 - Running Pipeline - INFO - Step 3: Predict and Evaluation
+2025-11-04 19:00:00,859 - Running Pipeline - INFO - MLflow setup completed successfully
+2025-11-04 19:03:19,796 - Running Pipeline - INFO - Deleted existing MLflow database
+2025-11-04 19:03:19,796 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-04 19:03:19,797 - Running Pipeline - INFO - Step 1: loading data
+2025-11-04 19:03:20,007 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-04 19:03:20,054 - Running Pipeline - INFO - Step 3: Predict and Evaluation
+2025-11-04 19:03:23,597 - Running Pipeline - INFO - MLflow setup completed successfully
+2025-11-04 19:08:15,281 - Running Pipeline - INFO - Deleted existing MLflow database
+2025-11-04 19:08:15,281 - Running Pipeline - INFO - Starting pipeline execution
+2025-11-04 19:08:15,281 - Running Pipeline - INFO - Step 1: loading data
+2025-11-04 19:08:15,609 - Running Pipeline - INFO - Step 2: Preprocessing Data
+2025-11-04 19:08:15,699 - Running Pipeline - INFO - Step 3: Predict and Evaluation
+2025-11-04 19:08:17,845 - Running Pipeline - INFO - MLflow setup completed successfully
